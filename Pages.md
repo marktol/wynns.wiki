@@ -1,18 +1,19 @@
 **Header**
 
 All pages have the same header at the top.
-Header has a logo, links to Catalog and Contact pages, search bar (search all products by vendor code (артикул) and name), and a cart icon that redirects user to the Cart page.
+Header has a logo, button with dropdown for pisking a catigory, search bar (search all products by vendor code (артикул) and name), and a cart icon that redirects user to the Cart page.
 
 ## Home
 route: `/`
 
-Contains shop and products description.
-Has a button to go to the Catalog page.
+Some picture or video related to wynns.
+4 widgets for categories with top 3 products in them.
+Description about site.
 
 ## Catalog
 route: `/products`
 
-Shows product categories first. After clicking on a category, the list of products from this category is opened.
+Shows product sub-categories first. After clicking on a sub-category, the list of products from this category is opened.
 The list of products can be filtered by vendor code (артикул) and name.
 
 ## Product view
